@@ -2,7 +2,7 @@
 
 EDItX-liitännäisessä voi määrittää erilaisia asetuksia EDItX-hankintaan liittyen. Liitännäinen löytyy Ylläpito -> Liitännäiset -> EDItX
 
-<img width="1048" height="867" alt="kuva" src="https://github.com/user-attachments/assets/cbeb600a-2e0a-4fcb-89d8-1ca477573992" />
+<img width="1048" height="767" alt="kuva" src="https://github.com/user-attachments/assets/cbeb600a-2e0a-4fcb-89d8-1ca477573992" />
 
 Käsittelysäännöt:
 
